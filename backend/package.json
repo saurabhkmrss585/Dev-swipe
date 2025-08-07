@@ -1,0 +1,36 @@
+{
+  "name": "devswipe",
+  "version": "1.0.0",
+  "description": "tinder for dev",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "node",
+    "js",
+    "js"
+  ],
+  "author": "Itsaimsd",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-ses": "^3.741.0",
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.4",
+    "node-cron": "^3.0.3",
+    "validation": "^0.0.1",
+    "validator": "^13.12.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
